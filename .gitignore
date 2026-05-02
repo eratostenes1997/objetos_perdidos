@@ -1,0 +1,21 @@
+# Node modules (MUY IMPORTANTE)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno (por si luego usas)
+.env
+
+# Archivos temporales
+*.tmp
+*.log
+
+# VS Code (opcional)
+.vscode/
